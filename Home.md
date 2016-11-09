@@ -19,6 +19,18 @@ The goal is to achieve:
 * Correct use of containers
 
 # Theme
-You wake up drooling in an unfamiliar place. The touch of stone-cold floor tiles and the bad taste in your mouth makes you feel sick. As you slowly regain consciousness you try to figure everything out....but nothing comes and eventually you realize that you aren't even fully aware of who you are. 
+You wake up drooling on the floor of an unfamiliar place. The touch of stone-cold floor tiles and the bad taste in your mouth make you feel sick. As you slowly regain consciousness you try to figure everything out...but nothing comes up and eventually you realize that you aren't even fully aware of who you are. What to do? Where to go? You are decided to find out the answers to all of these questions ringing in your head.
 
-# 
+# Map
+TBD (5-8 rooms)
+
+# Gameplay
+Since this is an adventure text game, you are prompted to enter commands that will allow you to control the Player Character at your will.
+Without any further ado, here's a list with the commands that can be used during the game (with some examples of what you can't do as well):
+
+Command | Description 
+------- | -----------
+help    | 
+look    | look 
+        | look up
+
