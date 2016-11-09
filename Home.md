@@ -1,4 +1,4 @@
-Hello stranger!  
+Greetings stranger!  
 Welcome to the ***In the depths of Zork*** wiki...
 
 # About "In the depths of Zork"
@@ -25,12 +25,49 @@ You wake up drooling on the floor of an unfamiliar place. The touch of stone-col
 TBD (5-8 rooms)
 
 # Gameplay
-Since this is an adventure text game, you are prompted to enter commands that will allow you to control the Player Character at your will.
-Without any further ado, here's a list with the commands that can be used during the game (with some examples of what you can't do as well):
+Since this is an adventure text game, you are prompted to enter commands that will allow you to control the Player Character at your will. Commands are entered in one line and are terminated by a carriage return.
+Without any further ado, let's see the commands that can be used during the game (with some examples of what you can't do as well).
 
-Command | Description 
-------- | -----------
-help    | 
-look    | look 
-        | look up
+## Simple Commands
 
+Command | Abreviation | Description 
+------- | ----------- | -----------
+HELP    | | Gives you a list of available commands
+INFO    | | Prints basic information about the game
+ABOUT   | | Same as INFO
+QUIT    | Q | Allows you to QUIT the game and go on with your life
+SAVE    | | Saves your progress in the game to file
+RESTORE | | Restores a saved game (if any)
+RESTART | | Restarts the game
+LOAD    | | Same as RESTORE
+LOOK    | L | Prints a description of the area
+SCORE   | | Prints your current score
+TIME    | | Shows how long you have been playing to the game
+DIAGNOSE | | Tells you about your wounds, if any
+STATUS  | | Same as DIAGNOSE
+INVENTORY | I | Shows a list of the objects that you carry
+
+## How to construct more complex commands
+
+For most of the actions in the game, it will be necessary to elaborate commands a little bit more, since actions often involve other game elements, objects, NPCs...
+The following table explains this kind of commands with examples.
+
+Command | Example
+------- | -------
+GO *\<DIRECTION>* | GO NORTHEAST
+*\<DIRECTION>* | UP
+TAKE *\<OBJECT>* | TAKE KNIFE
+GET *\<OBJECT>* | GET KNIFE
+PICK UP *\<OBJECT>* | PICK UP KNIFE
+TAKE *\<OBJECT>* FROM *\<CONTAINER>* | TAKE CLUB FROM CABINET
+PICK UP *\<OBJECT>* FROM *\<CONTAINER>* | PICK UP CLUB FROM CABINET
+PUT *\<OBJECT>* IN *\<CONTAINER>* | PUT SHIELD IN CHEST
+MOVE *\<OBJECT>* | MOVE TABLE
+
+
+
+
+### Some important notes about these commands:
+* \<Direction> can be UP, DOWN, NORTH, SOUTH, NORTHEAST, etc. or in abreviated form U, D, N, NE, E, SE, S, SW, W, NW
+* As it can be seen in the table, GO is an optional keyword when specifying directions
+* Sometimes an adjective is required for the command to work when there are two objects with the same name, e.g. RED BUTTON vs BLUE BUTTON
