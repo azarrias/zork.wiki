@@ -63,11 +63,11 @@ TAKE *\<OBJECT>* FROM *\<CONTAINER>* | TAKE CLUB FROM CABINET
 PICK UP *\<OBJECT>* FROM *\<CONTAINER>* | PICK UP CLUB FROM CABINET
 PUT *\<OBJECT>* IN *\<CONTAINER>* | PUT SHIELD IN CHEST
 MOVE *\<OBJECT>* | MOVE TABLE
-
-
-
+DRINK *\<OBJECT>* | DRINK WATER
+EAT *\<OBJECT>* | EAT APPLE
 
 ### Some important notes about these commands:
-* \<Direction> can be UP, DOWN, NORTH, SOUTH, NORTHEAST, etc. or in abreviated form U, D, N, NE, E, SE, S, SW, W, NW
+* \<Direction> can be UP, DOWN, NORTH, SOUTH, NORTHEAST, etc. or in abbreviated form U, D, N, NE, E, SE, S, SW, W, NW
+* \<Direction> can also be IN or OUT, but these cannot be abbreviated
 * As it can be seen in the table, GO is an optional keyword when specifying directions
 * Sometimes an adjective is required for the command to work when there are two objects with the same name, e.g. RED BUTTON vs BLUE BUTTON
