@@ -22,7 +22,7 @@ The goal is to achieve:
 You wake up drooling on the floor of an unfamiliar place. The touch of stone-cold floor tiles and the bad taste in your mouth make you feel sick. As you slowly regain consciousness you try to figure everything out...but nothing comes up and eventually you realize that you aren't even fully aware of who you are. What to do? Where to go? You are decided to find out the answers to all of these questions ringing in your head.
 
 # Map
-[[images/map.png]]
+![Map of the game](https://github.com/azarrias/zork/blob/master/wiki/map.png)
 
 # Gameplay
 Since this is an adventure text game, you are prompted to enter commands that will allow you to control the Player Character at your will. Commands are entered in one line and are terminated by a carriage return.
