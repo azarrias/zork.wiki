@@ -36,8 +36,6 @@ HELP    | | Gives you a list of available commands
 INFO    | | Prints basic information about the game
 ABOUT   | | Same as INFO
 QUIT    | Q | Allows you to QUIT the game and go on with your life
-SAVE    | | Saves your progress in the game to file
-RESTORE | | Restores a saved game (if any)
 RESTART | | Restarts the game
 LOAD    | | Same as RESTORE
 LOOK    | L | Prints a description of the area
@@ -56,23 +54,26 @@ Command | Example
 ------- | -------
 GO *\<DIRECTION>* | GO NORTHEAST
 *\<DIRECTION>* | UP
-ENTER *\<LOCATION>* | ENTER HOUSE
-EXIT *\<LOCATION>* | EXIT HOUSE
 TAKE *\<OBJECT>* | TAKE KNIFE
 GET *\<OBJECT>* | GET KNIFE
 PICK UP *\<OBJECT>* | PICK UP KNIFE
-TAKE *\<OBJECT>* FROM *\<CONTAINER>* | TAKE CLUB FROM CABINET
-PICK UP *\<OBJECT>* FROM *\<CONTAINER>* | PICK UP CLUB FROM CABINET
 PUT *\<OBJECT>* IN *\<CONTAINER>* | PUT SHIELD IN CHEST
+DROP *\<OBJECT>* INTO *\<CONTAINER>* | DROP SHIED INTO CHEST
 DROP *\<OBJECT>* | DROP BRICK
-ATTACK *\<NPC>* WITH *\<OBJECT>* | ATTACK BEHEMOTH WITH DAGGER
+ATTACK *\<NPC>* | ATTACK BEHEMOTH
 READ *\<OBJECT>* | READ NOTE
 MOVE *\<OBJECT>* | MOVE TABLE
 DRINK *\<OBJECT>* | DRINK WATER
 EAT *\<OBJECT>* | EAT APPLE
+OPEN *\<DIRECTION>* DOOR | OPEN NORTH DOOR
+OPEN *\<CLOSED_OBJECT>* | OPEN CHEST
+OPEN *\<CLOSED_OBJECT>* | OPEN CHEST
+CLOSE *\<OPEN_OBJECT>* | CLOSE CHEST
 
 ### Some important notes about these commands:
 * \<Direction> can be UP, DOWN, NORTH, SOUTH, NORTHEAST, etc. or in abbreviated form U, D, N, NE, E, SE, S, SW, W, NW
 * \<Direction> can also be IN or OUT, but these cannot be abbreviated
 * As it can be seen in the table, GO is an optional keyword when specifying directions
-* Sometimes an adjective is required for the command to work when there are two objects with the same name, e.g. RED BUTTON vs BLUE BUTTON
+* Sometimes it is possible to PICK UP, GET or TAKE an object from a container, if the container is open.
+* When there is a DOOR between two ROOMs, it is not mandatory to open it to go from one ROOM to the other one (it is assumed that the player will open it automatically to make the gameplay more agile).
+* If a DOOR or CONTAINER is locked, the key to it must be in your inventory in order to open it.
